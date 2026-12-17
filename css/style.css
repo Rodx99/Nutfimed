@@ -9863,3 +9863,22 @@ h6,
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
 }
+
+/* Aviso sobre la tabla de ejemplo del historial. */
+.table-container {
+    flex-wrap: wrap;
+}
+
+.tabla-ejemplo {
+    flex-basis: 100%;
+    margin: 0 0 12px;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* En el celular la tabla mantiene un ancho mínimo y se desliza de costado. */
+@media (max-width: 767.98px) {
+    .u-table-entity {
+        min-width: 640px;
+    }
+}
