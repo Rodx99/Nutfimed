@@ -9856,3 +9856,10 @@ h6,
         transform: none;
     }
 }
+
+/* La tabla del historial de fisioterapia es más ancha que un celular: que se deslice
+   de costado dentro de su recuadro en vez de mover toda la página. */
+.u-table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
