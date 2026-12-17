@@ -4,4 +4,4 @@ Sitio de un centro de nutrición, fisioterapia y medicina: presenta los servicio
 
 **En vivo:** <https://rodx99.github.io/Nutfimed/>
 
-Hecho con HTML, CSS y JavaScript con Bootstrap. La primera versión, de 2023, está en [GestionWeb](https://github.com/Rodx99/GestionWeb).
+Hecho con HTML, CSS y JavaScript con Bootstrap.
