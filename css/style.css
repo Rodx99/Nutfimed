@@ -9882,3 +9882,12 @@ h6,
         min-width: 640px;
     }
 }
+
+/* En el celular la fila vuelve al margen estándar de Bootstrap (-15px):
+   con los 30px por lado de arriba, las tarjetas quedaban en 240px de ancho. */
+@media (max-width: 575.98px) {
+    .row:not(.no-gutters) {
+        margin-right: -15px;
+        margin-left: -15px;
+    }
+}
